@@ -1,0 +1,9 @@
+id,title,type,status,visibility,version,updated_at
+R001,Toán 10 – Hàm số bậc hai,textbook,published,public,3,2026-11-20
+R002,Phiếu bài tập: Phương trình bậc hai và định lí Vi-ét,worksheet,published,public,1,2026-12-01
+R003,Toán 9 – Phương trình bậc hai một ẩn,textbook,published,public,2,2026-10-15
+R004,Toán 10 – Bất phương trình bậc hai (bản nháp),textbook,draft,internal,1,2026-12-20
+R005,Vật lý 10 – Chuyển động thẳng biến đổi đều,textbook,published,public,2,2026-11-05
+R006,Vật lý 10 – Rơi tự do,lecture_slide,published,public,1,2026-11-12
+R007,Vật lý 10 – Chuyển động ném ngang,textbook,published,internal,1,2026-12-10
+R008,Toán 11 – Đạo hàm và ý nghĩa,textbook,published,public,2,2026-11-28

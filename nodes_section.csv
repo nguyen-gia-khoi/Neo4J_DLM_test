@@ -1,0 +1,18 @@
+id,resource_id,title,level,order
+R001-S1,R001,Bài 1. Khái niệm hàm số bậc hai,1,1
+R001-S2,R001,Bài 2. Đồ thị hàm số bậc hai,1,2
+R001-S2-S1,R001,2.1 Đỉnh và trục đối xứng,2,1
+R002-S1,R002,Phần A. Giải phương trình,1,1
+R002-S2,R002,Phần B. Định lí Vi-ét,1,2
+R003-S1,R003,Bài 1. Định nghĩa,1,1
+R003-S2,R003,Bài 2. Công thức nghiệm,1,2
+R003-S3,R003,Bài 3. Hệ thức Vi-ét,1,3
+R004-S1,R004,Bài 1. Dấu của tam thức bậc hai,1,1
+R004-S2,R004,Bài 2. Giải bất phương trình,1,2
+R005-S1,R005,Bài 1. Gia tốc,1,1
+R005-S2,R005,Bài 2. Phương trình chuyển động,1,2
+R006-S1,R006,1. Đặc điểm rơi tự do,1,1
+R006-S2,R006,2. Công thức,1,2
+R007-S1,R007,1. Phân tích chuyển động,1,1
+R008-S1,R008,Bài 1. Định nghĩa đạo hàm,1,1
+R008-S2,R008,Bài 2. Ý nghĩa vật lí,1,2

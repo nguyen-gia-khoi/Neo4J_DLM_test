@@ -1,0 +1,25 @@
+id,resource_id,section_id,mongo_id,order,token_count,preview
+R001-C01,R001,R001-S1,mongo_r001_c01,1,22,Hàm số bậc hai là hàm số cho bởi công thức y = ax² + bx + c với a ≠ 0.
+R001-C02,R001,R001-S1,mongo_r001_c02,2,24,"Ví dụ: y = 2x² − 3x + 1 là hàm số bậc hai với a = 2, b = −3, c = 1."
+R001-C03,R001,R001-S2,mongo_r001_c03,3,18,"Đồ thị hàm số bậc hai là một parabol, quay bề lõm lên trên khi a > 0."
+R001-C04,R001,R001-S2-S1,mongo_r001_c04,4,7,Đỉnh parabol có toạ độ (−b/2a; −Δ/4a).
+R001-C05,R001,R001-S2-S1,mongo_r001_c05,5,12,Trục đối xứng là đường thẳng x = −b/2a đi qua đỉnh.
+R002-C01,R002,R002-S1,mongo_r002_c01,1,16,Bài 1: Giải phương trình x² − 5x + 6 = 0 bằng công thức nghiệm.
+R002-C02,R002,R002-S1,mongo_r002_c02,2,19,Bài 2: Tính Δ và biện luận số nghiệm của phương trình x² + 2x + m = 0.
+R002-C03,R002,R002-S2,mongo_r002_c03,3,20,"Bài 3: Không giải phương trình, tính tổng và tích hai nghiệm của 2x² − 7x + 3 = 0."
+R003-C01,R003,R003-S1,mongo_r003_c01,1,20,"Phương trình bậc hai một ẩn có dạng ax² + bx + c = 0, trong đó a ≠ 0."
+R003-C02,R003,R003-S2,mongo_r003_c02,2,14,Biệt thức Δ = b² − 4ac quyết định số nghiệm của phương trình.
+R003-C03,R003,R003-S2,mongo_r003_c03,3,16,"Nếu Δ > 0, phương trình có hai nghiệm phân biệt x = (−b ± √Δ)/2a."
+R003-C04,R003,R003-S3,mongo_r003_c04,4,15,"Nếu x₁, x₂ là nghiệm thì x₁ + x₂ = −b/a và x₁·x₂ = c/a."
+R004-C01,R004,R004-S1,mongo_r004_c01,1,15,f(x) = ax² + bx + c cùng dấu với a khi Δ < 0.
+R004-C02,R004,R004-S2,mongo_r004_c02,2,14,Giải x² − 3x + 2 > 0 bằng cách xét dấu tam thức.
+R005-C01,R005,R005-S1,mongo_r005_c01,1,17,Gia tốc a = Δv/Δt đặc trưng cho sự biến thiên nhanh hay chậm của vận tốc.
+R005-C02,R005,R005-S2,mongo_r005_c02,2,7,Vận tốc: v = v₀ + at.
+R005-C03,R005,R005-S2,mongo_r005_c03,3,16,"Toạ độ: x = x₀ + v₀t + ½at², đồ thị x(t) là một nhánh parabol."
+R006-C01,R006,R006-S1,mongo_r006_c01,1,16,"Rơi tự do là chuyển động nhanh dần đều với gia tốc g ≈ 9,8 m/s²."
+R006-C02,R006,R006-S2,mongo_r006_c02,2,11,Quãng đường rơi: s = ½gt²; vận tốc: v = gt.
+R007-C01,R007,R007-S1,mongo_r007_c01,1,17,Ném ngang gồm chuyển động đều theo phương ngang và rơi tự do theo phương thẳng đứng.
+R007-C02,R007,R007-S1,mongo_r007_c02,2,13,Quỹ đạo của vật ném ngang là một nhánh parabol y = g·x²/(2v₀²).
+R008-C01,R008,R008-S1,mongo_r008_c01,1,14,Đạo hàm f'(x₀) là giới hạn của tỉ số Δy/Δx khi Δx → 0.
+R008-C02,R008,R008-S2,mongo_r008_c02,2,16,Vận tốc tức thời là đạo hàm của quãng đường theo thời gian: v(t) = s'(t).
+R008-C03,R008,R008-S2,mongo_r008_c03,3,13,Gia tốc tức thời là đạo hàm của vận tốc: a(t) = v'(t).

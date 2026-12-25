@@ -1,0 +1,20 @@
+id,name,normalized,aliases
+ham_so,Hàm số,ham so,function
+ham_so_bac_hai,Hàm số bậc hai,ham so bac hai,hàm bậc 2;quadratic function
+parabol,Parabol,parabol,đồ thị parabol;parabola
+dinh_parabol,Đỉnh parabol,dinh parabol,toạ độ đỉnh
+truc_doi_xung,Trục đối xứng,truc doi xung,axis of symmetry
+phuong_trinh_bac_hai,Phương trình bậc hai,phuong trinh bac hai,PT bậc 2;PT bậc hai;quadratic equation
+biet_thuc_delta,Biệt thức delta,biet thuc delta,delta;Δ;discriminant
+dinh_ly_viet,Định lí Vi-ét,dinh li vi et,định lý Viet;Vieta
+dau_tam_thuc,Dấu của tam thức bậc hai,dau cua tam thuc bac hai,xét dấu tam thức
+bat_phuong_trinh_bac_hai,Bất phương trình bậc hai,bat phuong trinh bac hai,BPT bậc 2
+van_toc,Vận tốc,van toc,velocity
+gia_toc,Gia tốc,gia toc,acceleration
+chuyen_dong_bien_doi_deu,Chuyển động thẳng biến đổi đều,chuyen dong thang bien doi deu,CĐTBĐĐ
+roi_tu_do,Rơi tự do,roi tu do,free fall
+gia_toc_trong_truong,Gia tốc trọng trường,gia toc trong truong,g;gia tốc rơi tự do
+nem_ngang,Ném ngang,nem ngang,chuyển động ném ngang;horizontal projectile
+dao_ham,Đạo hàm,dao ham,derivative
+toc_do_bien_thien,Tốc độ biến thiên,toc do bien thien,tốc độ thay đổi tức thời
+bai_tap,Bài tập,bai tap,luyện tập;exercise

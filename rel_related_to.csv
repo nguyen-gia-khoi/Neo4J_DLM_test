@@ -1,0 +1,8 @@
+concept_a,concept_b,weight,source
+dao_ham,van_toc,0.85,llm
+dao_ham,gia_toc,0.8,llm
+toc_do_bien_thien,gia_toc,0.7,cooccurrence
+parabol,nem_ngang,0.75,cooccurrence
+parabol,chuyen_dong_bien_doi_deu,0.6,cooccurrence
+ham_so_bac_hai,phuong_trinh_bac_hai,0.8,llm
+biet_thuc_delta,dinh_parabol,0.55,cooccurrence

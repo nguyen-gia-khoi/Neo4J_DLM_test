@@ -1,0 +1,9 @@
+child_concept_id,parent_concept_id
+ham_so_bac_hai,ham_so
+parabol,ham_so_bac_hai
+dinh_parabol,parabol
+truc_doi_xung,parabol
+biet_thuc_delta,phuong_trinh_bac_hai
+dinh_ly_viet,phuong_trinh_bac_hai
+roi_tu_do,chuyen_dong_bien_doi_deu
+gia_toc_trong_truong,roi_tu_do

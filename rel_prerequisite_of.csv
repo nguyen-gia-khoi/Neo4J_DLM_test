@@ -1,0 +1,10 @@
+prereq_concept_id,concept_id
+ham_so,ham_so_bac_hai
+phuong_trinh_bac_hai,dau_tam_thuc
+dau_tam_thuc,bat_phuong_trinh_bac_hai
+ham_so,dao_ham
+van_toc,gia_toc
+gia_toc,chuyen_dong_bien_doi_deu
+chuyen_dong_bien_doi_deu,roi_tu_do
+roi_tu_do,nem_ngang
+phuong_trinh_bac_hai,dinh_ly_viet
